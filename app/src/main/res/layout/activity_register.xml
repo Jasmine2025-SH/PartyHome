@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@android:color/white"
+    android:padding="@dimen/dp_30"
+    tools:context="com.systop.party4.activity.RegisterActivity">
+
+    <LinearLayout
+        style="@style/edt_ll"
+        android:layout_marginBottom="@dimen/margin"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_height="wrap_content"
+            android:layout_width="wrap_content"
+            android:text="@string/txt_star"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/tvM" />
+
+        <TextView
+            style="@style/edt_tv"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin"
+            android:layout_width="wrap_content"
+            android:text="@string/phone" />
+
+        <EditText
+            style="@style/edt_tv"
+            android:autofillHints="@string/hint_phone"
+            android:hint="@string/hint_phone"
+            android:background="@android:color/transparent"
+            android:id="@+id/register_edt_phone"
+            android:inputType="phone"
+            android:layout_height="wrap_content"
+            android:layout_width="match_parent"
+            android:singleLine="true"
+            tools:ignore="LabelFor" />
+    </LinearLayout>
+    <LinearLayout
+        style="@style/edt_ll"
+        android:layout_marginBottom="@dimen/margin"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_star"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/tvM" />
+
+        <TextView
+            style="@style/edt_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin"
+            android:text="@string/code" />
+
+        <EditText
+            android:id="@+id/register_edt_code"
+            style="@style/edt_tv"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:autofillHints="@string/hint_code"
+            android:hint="@string/hint_code"
+            android:background="@android:color/transparent"
+            android:inputType="text"
+            android:singleLine="true"
+            tools:ignore="LabelFor" />
+
+        <TextView
+            android:id="@+id/register_tv_get_code"
+            style="@style/edt_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/getCode" />
+    </LinearLayout>
+
+    <LinearLayout
+        style="@style/edt_ll"
+        android:layout_marginBottom="@dimen/margin"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_star"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/tvM" />
+
+        <TextView
+            style="@style/edt_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin"
+            android:text="@string/idcard" />
+
+        <EditText
+            android:id="@+id/register_edt_idcard"
+            style="@style/edt_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@android:color/transparent"
+            android:autofillHints="@string/hint_identifier"
+            android:hint="@string/hint_identifier"
+            android:inputType="textCapCharacters|textNoSuggestions"
+            android:maxLength="18"
+            android:singleLine="true"
+            tools:ignore="LabelFor" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        style="@style/edt_ll"
+        android:layout_marginBottom="@dimen/margin"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_star"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/tvM" />
+
+        <TextView
+            style="@style/edt_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin"
+            android:text="@string/name" />
+
+        <EditText
+            android:id="@+id/register_edt_name"
+            style="@style/edt_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints=""
+            android:background="@android:color/transparent"
+            android:hint="@string/hint_name"
+            android:inputType="text"
+            android:singleLine="true" />
+    </LinearLayout>
+
+    <LinearLayout
+        style="@style/edt_ll"
+        android:layout_marginBottom="@dimen/margin"
+        android:orientation="horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/txt_star"
+            android:textColor="@color/colorPrimary"
+            android:textSize="@dimen/tvM" />
+
+        <TextView
+            style="@style/edt_tv"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="@dimen/margin"
+            android:text="@string/psw" />
+
+        <EditText
+            android:id="@+id/register_edt_psw"
+            style="@style/edt_tv"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:autofillHints="@string/hint_pwd"
+            android:hint="@string/hint_pwd"
+            android:background="@android:color/transparent"
+            android:inputType="textPassword"
+            android:maxLength="20"
+            android:singleLine="true" />
+    </LinearLayout>
+
+    <TextView
+        android:id="@+id/register_tv_register"
+        style="@style/btn"
+        android:layout_marginTop="@dimen/margin"
+        android:text="@string/register" />
+</LinearLayout>

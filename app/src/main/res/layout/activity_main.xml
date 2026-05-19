@@ -1,0 +1,135 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".activity.MainActivity">
+
+    <FrameLayout
+        android:id="@+id/main_fl_content"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_above="@+id/main_ll_bottom" />
+
+    <LinearLayout
+        android:id="@+id/main_ll_bottom"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_80"
+        android:layout_alignParentBottom="true"
+        android:layout_gravity="bottom"
+        android:background="@drawable/bg_line_top"
+        android:orientation="horizontal">
+
+        <LinearLayout
+            android:id="@+id/main_ll_1"
+            android:layout_width="0px"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/main_iv_1"
+                style="@style/tab_iv"
+                android:src="@mipmap/tab_home_selected" />
+
+            <TextView
+                android:id="@+id/main_tv_1"
+                style="@style/tab_tv"
+                android:text="首页" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main_ll_2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/main_iv_2"
+                style="@style/tab_iv"
+                android:src="@mipmap/tab_activity" />
+
+            <TextView
+                android:id="@+id/main_tv_2"
+                style="@style/tab_tv"
+                android:text="党建活动" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main_ll_3"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/main_iv_3"
+                style="@style/tab_iv" />
+
+            <TextView
+                android:id="@+id/main_tv_3"
+                style="@style/tab_tv"
+                android:text="网上党校" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main_ll_4"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/main_iv_4"
+                style="@style/tab_iv"
+                android:src="@mipmap/tab_dues" />
+
+            <TextView
+                android:id="@+id/main_tv_4"
+                style="@style/tab_tv"
+                android:text="我的党费" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/main_ll_5"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:orientation="vertical">
+
+            <ImageView
+                android:id="@+id/main_iv_5"
+                style="@style/tab_iv"
+                android:src="@mipmap/tab_person" />
+
+            <TextView
+                android:id="@+id/main_tv_5"
+                style="@style/tab_tv"
+                android:text="个人中心" />
+
+        </LinearLayout>
+
+    </LinearLayout>
+
+    <ImageView
+        android:id="@+id/main_iv_33"
+        android:layout_width="@dimen/dp_40"
+        android:layout_height="@dimen/dp_40"
+        android:layout_centerHorizontal="true"
+        android:layout_gravity="center_horizontal"
+        android:layout_alignParentBottom="true"
+        android:layout_marginBottom="@dimen/dp_25"
+        android:src="@mipmap/tab_school" />
+
+</RelativeLayout>

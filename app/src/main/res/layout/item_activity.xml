@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@drawable/bg_r_white"
+            android:layout_margin="@dimen/margin"
+            android:paddingLeft="@dimen/margin"
+            android:paddingRight="@dimen/margin">
+
+            <TextView
+                android:id="@+id/activity_tv_year"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_line_bottom"
+                android:drawableLeft="@mipmap/tab_activity_selected"
+                android:drawablePadding="@dimen/marginM"
+                android:paddingTop="@dimen/marginM"
+                android:paddingBottom="@dimen/marginM"
+                android:text="2019年"
+                android:textColor="@color/c_333333"
+                android:textSize="@dimen/tvB" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@drawable/bg_line_bottom"
+                android:orientation="vertical"
+                android:paddingTop="@dimen/marginM"
+                android:paddingBottom="@dimen/marginM">
+
+                <TextView
+                    android:id="@+id/activity_tv_title"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text=""
+                    android:textColor="@color/colorPrimary"
+                    android:textSize="@dimen/tvB" />
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/marginM"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="活动地点："
+                        android:textColor="@color/c_333333"
+                        android:textSize="@dimen/tvM" />
+
+                    <TextView
+                        android:id="@+id/activity_tv_address"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/c_666666"
+                        android:textSize="@dimen/tvM" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/marginM"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="活动时间："
+                        android:textColor="@color/c_333333"
+                        android:textSize="@dimen/tvM" />
+
+                    <TextView
+                        android:id="@+id/activity_tv_date"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/c_666666"
+                        android:textSize="@dimen/tvM" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="@dimen/marginM"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="活动介绍："
+                        android:textColor="@color/c_333333"
+                        android:textSize="@dimen/tvM" />
+
+                    <TextView
+                        android:layout_marginTop="@dimen/marginM"
+                        android:id="@+id/activity_tv_des"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text=""
+                        android:textColor="@color/c_666666"
+                        android:textSize="@dimen/tvS" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:paddingTop="@dimen/marginM"
+                android:paddingBottom="@dimen/marginM">
+
+                <TextView
+                    android:id="@+id/activity_tv_num"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="报名人数："
+                    android:textColor="@color/c_666666"
+                    android:textSize="@dimen/tvM" />
+
+                <TextView
+                    android:id="@+id/activity_tv_btn"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_btn_small"
+                    android:paddingLeft="@dimen/dp_20"
+                    android:paddingTop="@dimen/marginS"
+                    android:paddingRight="@dimen/dp_20"
+                    android:paddingBottom="@dimen/marginS"
+                    android:text="签  到"
+                    android:textColor="@android:color/white"
+                    android:textSize="@dimen/tvM" />
+            </LinearLayout>
+        </LinearLayout>
+
+</LinearLayout>

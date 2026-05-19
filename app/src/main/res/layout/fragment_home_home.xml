@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView android:id="@+id/fragment_home_home_sv"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:scrollbars="none"
+    xmlns:android="http://schemas.android.com/apk/res/android">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:background="@android:color/white"
+                android:gravity="center_horizontal"
+                android:orientation="vertical">
+
+                <com.systop.party4.view.CustomBanner
+                    android:id="@+id/fragment_home_home_banner"
+                    android:layout_width="match_parent"
+                    android:layout_height="@dimen/dp_180" />
+
+                <TextView
+                    android:id="@+id/fragment_home_home_tv_banner"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_margin="@dimen/dp_8"
+                    android:gravity="center"
+                    android:textColor="@color/c_333333"
+                    android:textSize="@dimen/tvM" />
+            </LinearLayout>
+
+            <TextView style="@style/line_wide" />
+
+            <com.systop.party4.view.NestingListView
+                android:id="@+id/fragment_home_home_nlv"
+                style="@style/lv"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:divider="@color/line"
+                android:dividerHeight="@dimen/marginM" />
+        </LinearLayout>
+</ScrollView>

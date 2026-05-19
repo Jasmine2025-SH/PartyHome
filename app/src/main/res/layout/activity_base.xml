@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".base.BaseActivity">
+
+    <RelativeLayout
+        android:id="@+id/base_rl"
+        android:layout_width="match_parent"
+        android:layout_height="@dimen/dp_44"
+        android:visibility="visible"
+        android:background="@color/colorPrimary">
+
+        <ImageButton
+            android:id="@+id/base_ibtn_back"
+            android:layout_width="@dimen/dp_44"
+            android:layout_height="@dimen/dp_44"
+            android:layout_centerVertical="true"
+            android:background="@drawable/bg_click_back"
+            android:contentDescription="@string/back"
+            android:src="@drawable/ic_fanhui" />
+
+        <TextView
+            android:id="@+id/base_tv_title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_centerHorizontal="true"
+            android:layout_centerVertical="true"
+            android:ellipsize="end"
+            android:maxEms="15"
+            android:singleLine="true"
+            android:text="@string/title"
+            android:textColor="@color/title"
+            android:textSize="@dimen/sp_18"
+            android:textStyle="bold"
+            android:visibility="visible" />
+    </RelativeLayout>
+
+    <FrameLayout
+        android:id="@+id/base_fl_content"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+
+
+</LinearLayout>

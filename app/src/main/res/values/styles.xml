@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--底部导航-->
+    <style name="tab_iv">
+        <item name="android:layout_width">@dimen/dp_20</item>
+        <item name="android:layout_height">@dimen/dp_20</item>
+        <item name="android:layout_marginBottom">@dimen/dp_4</item>
+    </style>
+
+    <style name="tab_tv">
+        <item name="android:layout_width">wrap_content</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:textSize">@dimen/sp_12</item>
+        <item name="android:textColor">@color/c_1f1f1f</item>
+        <item name="android:visibility">visible</item>
+    </style>
+
+    <!--注册-->
+    <style name="edt_ll">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:gravity">center_vertical</item>
+        <item name="android:paddingLeft">@dimen/marginM</item>
+        <item name="android:paddingRight">@dimen/marginM</item>
+        <item name="android:paddingTop">@dimen/margin</item>
+        <item name="android:paddingBottom">@dimen/margin</item>
+        <item name="android:background">@drawable/bg_ll_edt</item>
+    </style>
+
+    <style name="line_wide">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/margin</item>
+        <item name="android:background">@color/background</item>
+    </style>
+
+    <style name="person_ll">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:paddingLeft">@dimen/margin</item>
+        <item name="android:paddingRight">@dimen/margin</item>
+        <item name="android:background">@drawable/bg_line_bottom</item>
+        <item name="android:orientation">horizontal</item>
+        <item name="android:paddingTop">@dimen/margin</item>
+        <item name="android:paddingBottom">@dimen/margin</item>
+    </style>
+
+    <style name="edt_tv">
+        <item name="android:textColor">@color/c_1f1f1f</item>
+        <item name="android:textSize">@dimen/tvM</item>
+    </style>
+
+    <style name="btn">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/dp_40</item>
+        <item name="android:gravity">center</item>
+        <item name="android:textColor">@android:color/white</item>
+        <item name="android:background">@drawable/bg_r</item>
+        <item name="android:textSize">@dimen/tvM</item>
+    </style>
+
+    <!--公共listview样式-->
+    <style name="lv">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:dividerHeight">@dimen/dp_0_5</item>
+        <item name="android:divider">@color/line</item>
+        <item name="android:scrollbars">none</item>
+        <item name="android:listSelector">@android:color/transparent</item>
+    </style>
+
+
+
+    <style name="line_red">
+        <item name="android:layout_width">@dimen/dp_5</item>
+        <item name="android:layout_height">@dimen/dp_15</item>
+        <item name="android:layout_marginRight">@dimen/marginM</item>
+        <item name="android:background">@color/colorPrimary</item>
+    </style>
+
+</resources>
